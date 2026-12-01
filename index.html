@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Corgi, Actually | Support</title>
+  <meta name="description" content="Support and privacy information for Milo's Farm by Corgi, Actually.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f6f3ec;
+      color: #29332b;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #4f7651, #71966b);
+      color: white;
+      text-align: center;
+      padding: 72px 20px 68px;
+    }
+
+    .brand {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.9;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(40px, 8vw, 62px);
+      line-height: 1.05;
+    }
+
+    .tagline {
+      margin: 16px 0 0;
+      font-size: 19px;
+      opacity: 0.92;
+    }
+
+    .wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 42px 20px 60px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 38px;
+    }
+
+    .intro h2 {
+      color: #436743;
+      font-size: 28px;
+      margin: 0 0 12px;
+    }
+
+    .intro p {
+      margin: 0;
+      color: #5d675e;
+      font-size: 17px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 4px 22px rgba(0,0,0,0.07);
+    }
+
+    .card h3 {
+      color: #436743;
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #626b63;
+      margin: 0 0 20px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 19px;
+      background: #557c55;
+      color: white;
+      border-radius: 9px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #436743;
+    }
+
+    .contact {
+      margin-top: 22px;
+      background: #eaf2e7;
+      border-left: 4px solid #71966b;
+      border-radius: 12px;
+      padding: 24px 28px;
+    }
+
+    .contact h3 {
+      color: #436743;
+      margin: 0 0 8px;
+    }
+
+    .contact p {
+      margin: 0;
+    }
+
+    .contact a {
+      color: #3e7046;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .footer {
+      text-align: center;
+      color: #737b73;
+      padding: 10px 20px 36px;
+      font-size: 14px;
+    }
+
+    .footer strong {
+      color: #557c55;
+    }
+
+    @media (max-width: 650px) {
+      .hero {
+        padding: 54px 18px 50px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .wrapper {
+        padding: 30px 14px 45px;
+      }
+
+      .card {
+        padding: 24px 21px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="brand">Corgi, Actually</div>
+    <h1>Milo's Farm</h1>
+    <p class="tagline">Life is complicated. Even for a Corgi.</p>
+  </header>
+
+  <main class="wrapper">
+
+    <section class="intro">
+      <h2>Welcome to Milo's Farm</h2>
+      <p>
+        Milo's Farm is a cozy, family-friendly herding game where players
+        help Milo guide sheep and cattle around the farm.
+      </p>
+    </section>
+
+    <section class="cards">
+
+      <article class="card">
+        <h3>Game Support</h3>
+        <p>
+          Learn how to play, find answers to common questions, troubleshoot
+          problems, or contact Corgi, Actually for help.
+        </p>
+
+        <a class="button" href="support.html">
+          Visit Support
+        </a>
+      </article>
+
+      <article class="card">
+        <h3>Privacy</h3>
+        <p>
+          Learn how information and privacy are handled when using
+          Milo's Farm.
+        </p>
+
+        <a class="button" href="privacy.html">
+          Privacy Policy
+        </a>
+      </article>
+
+    </section>
+
+    <section class="contact">
+      <h3>Need help?</h3>
+      <p>
+        Contact
+        <a href="mailto:support@corgiactually.com">
+          support@corgiactually.com
+        </a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <strong>Corgi, Actually</strong><br>
+    Milo's Farm<br>
+    &copy; 2026 Corgi, Actually
+  </footer>
+
+</body>
+</html>
