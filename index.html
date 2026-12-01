@@ -4,66 +4,110 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Corgi, Actually | Support</title>
-  <meta name="description" content="Support and privacy information for Milo's Farm by Corgi, Actually.">
+  <title>Corgi, Actually | Milo's Farm Support</title>
+
+  <meta
+    name="description"
+    content="Support, help, and privacy information for Milo's Farm by Corgi, Actually."
+  >
 
   <style>
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
+      padding: 0;
       background: #f6f3ec;
       color: #29332b;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
-    .hero {
+    a {
+      color: #3e7046;
+    }
+
+    /* ---------- Header ---------- */
+
+    .header {
       background: linear-gradient(135deg, #4f7651, #71966b);
-      color: white;
+      color: #ffffff;
       text-align: center;
-      padding: 72px 20px 68px;
+      padding: 58px 20px 68px;
     }
 
     .brand {
-      font-size: 15px;
+      margin-bottom: 10px;
+      font-size: 14px;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
-      opacity: 0.9;
-      margin-bottom: 12px;
+      opacity: 0.88;
     }
 
-    .hero h1 {
+    .header h1 {
       margin: 0;
-      font-size: clamp(40px, 8vw, 62px);
-      line-height: 1.05;
+      font-size: clamp(38px, 7vw, 58px);
+      line-height: 1.08;
     }
 
     .tagline {
-      margin: 16px 0 0;
-      font-size: 19px;
+      margin: 14px 0 0;
+      font-size: 18px;
       opacity: 0.92;
     }
 
+    /* ---------- Hero artwork ---------- */
+
+    .hero-art {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 940px;
+      margin: -38px auto 34px;
+      padding: 0 20px;
+    }
+
+    .hero-art img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 540px;
+      object-fit: cover;
+      object-position: center;
+      border: 5px solid #ffffff;
+      border-radius: 20px;
+      box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.14),
+        0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    /* ---------- Main content ---------- */
+
     .wrapper {
+      width: 100%;
       max-width: 900px;
       margin: 0 auto;
-      padding: 42px 20px 60px;
+      padding: 6px 20px 60px;
     }
 
     .intro {
-      text-align: center;
-      max-width: 660px;
+      max-width: 680px;
       margin: 0 auto 38px;
+      text-align: center;
     }
 
     .intro h2 {
+      margin: 0 0 10px;
       color: #436743;
       font-size: 28px;
-      margin: 0 0 12px;
+      line-height: 1.25;
     }
 
     .intro p {
@@ -72,6 +116,8 @@
       font-size: 17px;
     }
 
+    /* ---------- Cards ---------- */
+
     .cards {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -79,48 +125,79 @@
     }
 
     .card {
-      background: white;
+      background: #ffffff;
+      border: 1px solid #e9ebe6;
       border-radius: 16px;
       padding: 30px;
-      box-shadow: 0 4px 22px rgba(0,0,0,0.07);
+      box-shadow: 0 4px 22px rgba(0, 0, 0, 0.06);
     }
 
     .card h3 {
-      color: #436743;
       margin: 0 0 10px;
+      color: #436743;
       font-size: 22px;
     }
 
     .card p {
+      margin: 0 0 22px;
       color: #626b63;
-      margin: 0 0 20px;
     }
 
     .button {
       display: inline-block;
       padding: 11px 19px;
       background: #557c55;
-      color: white;
+      color: #ffffff;
       border-radius: 9px;
       font-weight: 700;
       text-decoration: none;
+      transition:
+        background-color 0.18s ease,
+        transform 0.18s ease;
     }
 
     .button:hover {
       background: #436743;
+      text-decoration: none;
+      transform: translateY(-1px);
     }
+
+    .button:focus-visible {
+      outline: 3px solid #a8c49f;
+      outline-offset: 3px;
+    }
+
+    /* ---------- Milo's Farm info ---------- */
+
+    .about {
+      margin-top: 22px;
+    }
+
+    .about h3 {
+      margin: 0 0 10px;
+      color: #436743;
+      font-size: 22px;
+    }
+
+    .about p {
+      margin: 0;
+      color: #626b63;
+    }
+
+    /* ---------- Contact ---------- */
 
     .contact {
       margin-top: 22px;
+      padding: 25px 28px;
       background: #eaf2e7;
       border-left: 4px solid #71966b;
       border-radius: 12px;
-      padding: 24px 28px;
     }
 
     .contact h3 {
-      color: #436743;
       margin: 0 0 8px;
+      color: #436743;
+      font-size: 21px;
     }
 
     .contact p {
@@ -133,10 +210,37 @@
       text-decoration: none;
     }
 
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Navigation ---------- */
+
+    .quick-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    .quick-links a {
+      color: #557c55;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .quick-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Footer ---------- */
+
     .footer {
-      text-align: center;
+      padding: 12px 20px 36px;
       color: #737b73;
-      padding: 10px 20px 36px;
+      text-align: center;
       font-size: 14px;
     }
 
@@ -144,21 +248,73 @@
       color: #557c55;
     }
 
+    .footer-tagline {
+      margin-top: 5px;
+      font-style: italic;
+    }
+
+    /* ---------- Mobile ---------- */
+
     @media (max-width: 650px) {
-      .hero {
-        padding: 54px 18px 50px;
+      .header {
+        padding: 44px 18px 58px;
+      }
+
+      .header h1 {
+        font-size: 36px;
+      }
+
+      .tagline {
+        font-size: 16px;
+      }
+
+      .hero-art {
+        margin: -28px auto 27px;
+        padding: 0 14px;
+      }
+
+      .hero-art img {
+        max-height: 390px;
+        border-width: 4px;
+        border-radius: 15px;
+      }
+
+      .wrapper {
+        padding: 4px 14px 42px;
+      }
+
+      .intro {
+        margin-bottom: 28px;
+      }
+
+      .intro h2 {
+        font-size: 24px;
+      }
+
+      .intro p {
+        font-size: 16px;
       }
 
       .cards {
         grid-template-columns: 1fr;
       }
 
-      .wrapper {
-        padding: 30px 14px 45px;
-      }
-
       .card {
         padding: 24px 21px;
+      }
+
+      .contact {
+        padding: 22px 21px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .button {
+        transition: none;
       }
     }
   </style>
@@ -166,52 +322,85 @@
 
 <body>
 
-  <header class="hero">
+  <header class="header">
     <div class="brand">Corgi, Actually</div>
+
     <h1>Milo's Farm</h1>
-    <p class="tagline">Life is complicated. Even for a Corgi.</p>
+
+    <p class="tagline">
+      Life is complicated. Even for a Corgi.
+    </p>
   </header>
+
+  <section class="hero-art" aria-label="Milo's Farm">
+    <img
+      src="assets/images/milo-farm-hero.png"
+      alt="Milo the Corgi on a colorful farm with sheep and cattle"
+    >
+  </section>
 
   <main class="wrapper">
 
     <section class="intro">
       <h2>Welcome to Milo's Farm</h2>
+
       <p>
-        Milo's Farm is a cozy, family-friendly herding game where players
-        help Milo guide sheep and cattle around the farm.
+        Help Milo put natural Corgi herding instincts to work in a cozy,
+        family-friendly farm adventure with sheep, cattle, scoring, stars,
+        and Paw Coins.
       </p>
     </section>
 
-    <section class="cards">
+    <section class="cards" aria-label="Support resources">
 
       <article class="card">
         <h3>Game Support</h3>
+
         <p>
-          Learn how to play, find answers to common questions, troubleshoot
-          problems, or contact Corgi, Actually for help.
+          Learn how to play Milo's Farm, find answers to common questions,
+          troubleshoot problems, and contact Corgi, Actually for help.
         </p>
 
-        <a class="button" href="support.html">
+        <a
+          class="button"
+          href="support.html"
+          aria-label="Visit Milo's Farm Support">
           Visit Support
         </a>
       </article>
 
       <article class="card">
-        <h3>Privacy</h3>
+        <h3>Privacy Policy</h3>
+
         <p>
-          Learn how information and privacy are handled when using
-          Milo's Farm.
+          Learn how privacy, game preferences, third-party services, and
+          information are handled when using Milo's Farm.
         </p>
 
-        <a class="button" href="privacy.html">
-          Privacy Policy
+        <a
+          class="button"
+          href="privacy.html"
+          aria-label="Read the Milo's Farm Privacy Policy">
+          Read Privacy Policy
         </a>
       </article>
 
     </section>
 
+    <section class="card about">
+      <h3>About Milo's Farm</h3>
+
+      <p>
+        Milo's Farm is a simple herding game from Corgi, Actually. Tap around
+        the farm to guide Milo as sheep and cattle wander, graze, and react to
+        the little Corgi's position. Herd the animals safely into their pens,
+        earn stars and Paw Coins, and replay levels to improve your score.
+      </p>
+    </section>
+
     <section class="contact">
       <h3>Need help?</h3>
+
       <p>
         Contact
         <a href="mailto:support@corgiactually.com">
@@ -220,12 +409,26 @@
       </p>
     </section>
 
+    <nav class="quick-links" aria-label="Support site navigation">
+      <a href="/">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:support@corgiactually.com">Contact</a>
+    </nav>
+
   </main>
 
   <footer class="footer">
     <strong>Corgi, Actually</strong><br>
-    Milo's Farm<br>
-    &copy; 2026 Corgi, Actually
+    Milo's Farm
+
+    <div class="footer-tagline">
+      Life is complicated. Even for a Corgi.
+    </div>
+
+    <div>
+      &copy; 2026 Corgi, Actually
+    </div>
   </footer>
 
 </body>
