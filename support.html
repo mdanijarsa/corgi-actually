@@ -6,9 +6,18 @@
 
   <title>Support | Milo's Farm</title>
 
+  <meta
+    name="description"
+    content="Help, support, troubleshooting, and frequently asked questions for Milo's Farm by Corgi, Actually."
+  >
+
   <style>
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -20,122 +29,242 @@
       line-height: 1.65;
     }
 
+    a {
+      color: #3e7046;
+    }
+
+    /* ---------- Header ---------- */
+
     .header {
-      background: #557c55;
-      color: white;
+      background: linear-gradient(135deg, #4f7651, #71966b);
+      color: #ffffff;
       text-align: center;
-      padding: 48px 20px 44px;
+      padding: 52px 20px 62px;
     }
 
     .brand {
+      margin-bottom: 10px;
       font-size: 14px;
       font-weight: 700;
-      letter-spacing: 1.5px;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      opacity: 0.85;
-      margin-bottom: 8px;
+      opacity: 0.88;
     }
 
     .header h1 {
       margin: 0;
-      font-size: 36px;
-      line-height: 1.2;
+      font-size: clamp(36px, 7vw, 52px);
+      line-height: 1.08;
     }
 
     .header p {
-      margin: 10px 0 0;
-      font-size: 17px;
-      opacity: 0.9;
+      margin: 12px 0 0;
+      font-size: 18px;
+      opacity: 0.92;
     }
 
+    /* ---------- Hero ---------- */
+
+    .hero-art {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 940px;
+      margin: -34px auto 34px;
+      padding: 0 20px;
+    }
+
+    .hero-art img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 430px;
+      object-fit: cover;
+      object-position: center;
+      border: 5px solid #ffffff;
+      border-radius: 20px;
+      box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.14),
+        0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    /* ---------- Layout ---------- */
+
     .wrapper {
-      max-width: 820px;
+      width: 100%;
+      max-width: 860px;
       margin: 0 auto;
-      padding: 42px 20px 60px;
+      padding: 5px 20px 60px;
     }
 
     .card {
-      background: white;
-      border-radius: 16px;
-      padding: 38px;
-      box-shadow: 0 4px 22px rgba(0, 0, 0, 0.07);
       margin-bottom: 20px;
+      padding: 34px;
+      background: #ffffff;
+      border: 1px solid #e9ebe6;
+      border-radius: 16px;
+      box-shadow: 0 4px 22px rgba(0, 0, 0, 0.06);
     }
 
-    h2 {
+    .card h2 {
+      margin: 0 0 12px;
       color: #436743;
-      font-size: 21px;
-      margin-top: 0;
-      margin-bottom: 10px;
+      font-size: 25px;
+      line-height: 1.25;
     }
 
-    p {
+    .card p {
       margin: 0 0 16px;
+      color: #5d675e;
     }
 
-    a {
-      color: #3e7046;
-      font-weight: 600;
-      text-decoration: none;
-    }
+    /* ---------- Intro ---------- */
 
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .hero-card {
+    .intro {
       text-align: center;
     }
 
-    .hero-card p {
-      max-width: 600px;
+    .intro p {
+      max-width: 650px;
       margin-left: auto;
       margin-right: auto;
+      font-size: 17px;
     }
 
     .button {
       display: inline-block;
-      margin-top: 8px;
-      padding: 12px 22px;
+      margin-top: 5px;
+      padding: 11px 19px;
       background: #557c55;
-      color: white;
+      color: #ffffff;
       border-radius: 9px;
       font-weight: 700;
       text-decoration: none;
+      transition:
+        background-color 0.18s ease,
+        transform 0.18s ease;
     }
 
     .button:hover {
       background: #436743;
       text-decoration: none;
+      transform: translateY(-1px);
     }
 
-    .faq {
+    .button:focus-visible {
+      outline: 3px solid #a8c49f;
+      outline-offset: 3px;
+    }
+
+    /* ---------- FAQ ---------- */
+
+    .faq-item {
+      padding: 22px 0;
       border-top: 1px solid #e5e7e5;
-      padding-top: 20px;
+    }
+
+    .faq-item:first-of-type {
+      padding-top: 8px;
+      border-top: 0;
+    }
+
+    .faq-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .faq-item h3 {
+      margin: 0 0 7px;
+      color: #364c38;
+      font-size: 18px;
+    }
+
+    .faq-item p {
+      margin: 0;
+    }
+
+    /* ---------- Tips ---------- */
+
+    .tip {
+      margin-top: 18px;
+      padding: 18px 20px;
+      background: #eef5eb;
+      border-left: 4px solid #71966b;
+      border-radius: 9px;
+      color: #455246;
+    }
+
+    /* ---------- Contact ---------- */
+
+    .contact {
+      background: #eaf2e7;
+      border-left: 4px solid #71966b;
+    }
+
+    .contact h2 {
+      margin-bottom: 8px;
+    }
+
+    .contact a {
+      color: #3e7046;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Secondary links ---------- */
+
+    .related-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
       margin-top: 20px;
     }
 
-    .faq:first-of-type {
-      border-top: 0;
-      padding-top: 0;
-      margin-top: 0;
+    .secondary-button {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid #739273;
+      border-radius: 9px;
+      color: #436743;
+      background: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
     }
 
-    .faq strong {
-      display: block;
-      color: #364c38;
-      margin-bottom: 5px;
+    .secondary-button:hover {
+      background: #f0f5ed;
     }
 
-    .contact {
-      background: #eef5eb;
-      border-left: 4px solid #6b9362;
+    /* ---------- Navigation ---------- */
+
+    .quick-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      font-size: 14px;
     }
+
+    .quick-links a {
+      color: #557c55;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .quick-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Footer ---------- */
 
     .footer {
-      text-align: center;
+      padding: 12px 20px 36px;
       color: #737b73;
-      padding: 8px 20px 32px;
+      text-align: center;
       font-size: 14px;
     }
 
@@ -143,26 +272,71 @@
       color: #557c55;
     }
 
-    @media (max-width: 600px) {
+    .footer-tagline {
+      margin: 5px 0;
+      font-style: italic;
+    }
+
+    /* ---------- Mobile ---------- */
+
+    @media (max-width: 650px) {
       .header {
-        padding: 38px 18px 34px;
+        padding: 42px 18px 54px;
       }
 
       .header h1 {
-        font-size: 29px;
+        font-size: 35px;
+      }
+
+      .header p {
+        font-size: 16px;
+      }
+
+      .hero-art {
+        margin: -27px auto 26px;
+        padding: 0 14px;
+      }
+
+      .hero-art img {
+        max-height: 340px;
+        border-width: 4px;
+        border-radius: 15px;
       }
 
       .wrapper {
-        padding: 22px 14px 40px;
+        padding: 4px 14px 42px;
       }
 
       .card {
         padding: 25px 21px;
-        border-radius: 12px;
+        border-radius: 13px;
       }
 
-      h2 {
-        font-size: 19px;
+      .card h2 {
+        font-size: 22px;
+      }
+
+      .faq-item h3 {
+        font-size: 17px;
+      }
+
+      .related-links {
+        flex-direction: column;
+      }
+
+      .secondary-button {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .button {
+        transition: none;
       }
     }
   </style>
@@ -172,74 +346,209 @@
 
   <header class="header">
     <div class="brand">Corgi, Actually</div>
+
     <h1>Milo's Farm</h1>
+
     <p>Support</p>
   </header>
 
+  <section class="hero-art" aria-label="Milo's Farm">
+    <img
+      src="assets/images/milo-farm-hero.png"
+      alt="Milo the Corgi on a colorful farm with sheep and cattle"
+    >
+  </section>
+
   <main class="wrapper">
 
-    <section class="card hero-card">
-      <h2>Welcome to Milo's Farm Support</h2>
+    <section class="card intro">
+      <h2>How can we help?</h2>
 
       <p>
-        Need help with Milo's Farm? You'll find answers to common questions
-        below. If something still isn't working, you can contact us directly.
+        Find answers to common questions about Milo's Farm below.
+        If something still isn't working, you can contact Corgi, Actually
+        directly.
       </p>
 
-      <a class="button" href="mailto:support@corgiactually.com">
+      <a
+        class="button"
+        href="mailto:support@corgiactually.com">
         Contact Support
       </a>
     </section>
 
     <section class="card">
-      <h2>Frequently Asked Questions</h2>
+      <h2>Playing Milo's Farm</h2>
 
-      <div class="faq">
-        <strong>How do I move Milo?</strong>
+      <div class="faq-item">
+        <h3>How do I move Milo?</h3>
+
         <p>
           Tap anywhere on the farm and Milo will move toward that location.
-          Position Milo behind or beside the animals to gently guide them
-          toward their pen.
+          Move Milo behind or beside an animal to guide the animal in the
+          direction you want it to go.
         </p>
       </div>
 
-      <div class="faq">
-        <strong>How do I complete a level?</strong>
+      <div class="faq-item">
+        <h3>How does herding work?</h3>
+
         <p>
-          Herd all of the required animals into their pen. Your progress is
-          shown in the animal counter at the top of the screen.
+          Sheep and cattle react to Milo's position. Approach an animal from
+          behind to encourage it forward, or move to either side to gently
+          change its direction.
         </p>
+
+        <div class="tip">
+          <strong>Tip:</strong>
+          If an animal is moving the wrong way, reposition Milo instead of
+          chasing directly behind it.
+        </div>
       </div>
 
-      <div class="faq">
-        <strong>What are Paw Coins?</strong>
+      <div class="faq-item">
+        <h3>How do I complete a level?</h3>
+
         <p>
-          Paw Coins are rewards you earn by successfully completing levels.
+          Guide the required number of animals safely into their pen.
+          The animal counter at the top of the screen shows your progress.
+          Once the full herd is safely penned, the level is complete.
         </p>
       </div>
 
-      <div class="faq">
-        <strong>Can I replay an earlier level?</strong>
+      <div class="faq-item">
+        <h3>Do sheep and cattle behave differently?</h3>
+
+        <p>
+          Yes. Sheep are quicker to react to Milo and tend to move more
+          readily, while cattle are larger, slower, and require Milo to stay
+          in a good herding position for longer.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Why are some animals grazing or resting?</h3>
+
+        <p>
+          Farm animals may wander, graze, or rest when Milo is not nearby.
+          When Milo approaches, the animals become alert and respond to his
+          herding position.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Levels and Rewards</h2>
+
+      <div class="faq-item">
+        <h3>What are stars?</h3>
+
+        <p>
+          Completing a level earns a star rating. Playing efficiently and
+          completing a herd more quickly can improve your rating.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What are Paw Coins?</h3>
+
+        <p>
+          Paw Coins are rewards earned by completing levels and reaching
+          certain performance goals.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I replay an earlier level?</h3>
+
         <p>
           Yes. Open Level Select and choose any level you have already
-          unlocked.
+          unlocked. Your best star rating remains saved.
         </p>
       </div>
 
-      <div class="faq">
-        <strong>How do I turn off the music or animal sounds?</strong>
+      <div class="faq-item">
+        <h3>What happens if I leave a level before finishing?</h3>
+
         <p>
-          Open the in-game Menu, choose Settings, and use the Background Music
-          and Animal Sounds controls.
+          Milo's Farm will ask you to confirm before leaving an unfinished
+          level. Progress from that attempt is discarded, but previously
+          earned Paw Coins, unlocked levels, and saved star ratings remain.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Sound and Settings</h2>
+
+      <div class="faq-item">
+        <h3>How do I turn off the background music?</h3>
+
+        <p>
+          Open the in-game Menu, choose Settings, and turn Background Music
+          off. You can turn it back on at any time.
         </p>
       </div>
 
-      <div class="faq">
-        <strong>My game isn't responding correctly. What should I try?</strong>
+      <div class="faq-item">
+        <h3>Can I turn off the animal sounds?</h3>
+
         <p>
-          Close Milo's Farm completely and reopen the app. If the problem
-          continues, contact support and describe what happened and which level
-          you were playing.
+          Yes. Open Menu, choose Settings, and turn Animal Sounds off.
+          Background music and animal sounds can be controlled independently.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Why didn't the music start immediately?</h3>
+
+        <p>
+          Some phones require a tap or other interaction before allowing
+          background audio to begin. Start or interact with the game and the
+          audio should become available.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Troubleshooting</h2>
+
+      <div class="faq-item">
+        <h3>The game isn't responding. What should I try?</h3>
+
+        <p>
+          Open the in-game Menu and try restarting the current level. If the
+          game still does not respond correctly, close Milo's Farm completely
+          and reopen it.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does Milo's Farm require an internet connection?</h3>
+
+        <p>
+          Yes. Milo's Farm currently requires an internet connection to load
+          and deliver the game experience.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>An animal seems stuck. What should I do?</h3>
+
+        <p>
+          Move Milo away and approach the animal from a different direction.
+          The game includes movement recovery behavior designed to help animals
+          move away from obstacles and continue responding to Milo.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>My score or level doesn't look right.</h3>
+
+        <p>
+          Try restarting the level from the Menu. If the problem continues,
+          contact support and include the level number and a short description
+          of what happened.
         </p>
       </div>
     </section>
@@ -248,7 +557,7 @@
       <h2>Contact Support</h2>
 
       <p>
-        If you have a question, encounter a problem, or would like to send
+        If you encounter a problem, have a question, or would like to share
         feedback about Milo's Farm, contact:
       </p>
 
@@ -261,29 +570,41 @@
       </p>
 
       <p>
-        When reporting a problem, please include the level you were playing
-        and a short description of what happened.
+        When reporting a problem, please include the level you were playing,
+        what you expected to happen, and what happened instead.
       </p>
+
+      <div class="related-links">
+        <a class="secondary-button" href="privacy.html">
+          Privacy Policy
+        </a>
+
+        <a class="secondary-button" href="/">
+          Milo's Farm Home
+        </a>
+      </div>
     </section>
 
-    <section class="card">
-      <h2>Privacy</h2>
-
-      <p>
-        Learn more about how privacy is handled in Milo's Farm.
-      </p>
-
-      <p>
-        <a href="privacy.html">View Milo's Farm Privacy Policy</a>
-      </p>
-    </section>
+    <nav class="quick-links" aria-label="Support site navigation">
+      <a href="/">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:support@corgiactually.com">Contact</a>
+    </nav>
 
   </main>
 
   <footer class="footer">
     <strong>Corgi, Actually</strong><br>
-    Milo's Farm<br>
-    &copy; 2026 Corgi, Actually
+    Milo's Farm
+
+    <div class="footer-tagline">
+      Life is complicated. Even for a Corgi.
+    </div>
+
+    <div>
+      &copy; 2026 Corgi, Actually
+    </div>
   </footer>
 
 </body>
